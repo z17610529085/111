@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#111214">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🐙 章鱼刷抖音"
+            android:textColor="#FF2D55"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="三步开启，悬浮球点一下就能刷"
+            android:textColor="#AAAAAA"
+            android:textSize="14sp" />
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#1E1F22"
+            android:padding="16dp"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+        <Button
+            android:id="@+id/btnAccessibility"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="① 开启无障碍服务"
+            android:backgroundTint="#FF2D55"
+            android:textColor="#FFFFFF" />
+        <Button
+            android:id="@+id/btnOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="② 开启悬浮窗权限"
+            android:backgroundTint="#FF2D55"
+            android:textColor="#FFFFFF" />
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="③ 显示悬浮球"
+            android:backgroundTint="#FF2D55"
+            android:textColor="#FFFFFF" />
+        <Button
+            android:id="@+id/btnVivo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="VIVO 自启动/后台保活设置"
+            android:backgroundTint="#333333"
+            android:textColor="#FFFFFF" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="使用说明：\n1. 先开无障碍，再开悬浮窗，最后点「显示悬浮球」\n2. 打开抖音，点悬浮球 → 设置间隔秒数 → 点开始\n3. 抖音里会自动上滑，点暂停即停\n4. VIVO 建议到 i管家 开启自启动、允许后台高耗电，避免被杀"
+            android:textColor="#888888"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>
