@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">章鱼刷抖音</string>
+    <string name="accessibility_desc">用于在抖音中自动执行上滑手势，实现自动刷视频。仅在你手动开启时工作，可随时关闭。</string>
+</resources>
